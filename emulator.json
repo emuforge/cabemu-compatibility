@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "cabemu",
+  "system": "arcade",
+  "system_name": "Arcade",
+  "about": "A 2D arcade emulator in Rust.",
+  "source": "emuforge/cabemu",
+  "docs": "/cabemu/",
+  "media": "/cabemu-compatibility/"
+}
